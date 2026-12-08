@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Santa's Workshop</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <div id="snow" class="snow-layer" aria-hidden="true"></div>
+    <main class="shell">
+        <header>
+            <div>
+                <div class="tag">WINTER & CHRISTMAS MINI GAMES</div>
+                <h1>Santa's Workshop</h1>
+                <p>Read it. Pack it. Send it!</p>
+            </div>
+            <div class="toolbar"><button id="sound" class="secondary" aria-pressed="false">Sound: off</button><button
+                    id="home" class="secondary hidden">Home</button></div>
+        </header>
+        <section class="scene">
+            <div class="roof"></div>
+            <div class="inside">
+                <section id="start" class="start">
+                    <div class="big">🎁</div>
+                    <h2>Welcome, little elf!</h2>
+                    <p>Read each order, choose the toy and the wrapping colour, then pack and send the gift.</p><label
+                        for="level">Choose your level</label><select id="level">
+                        <option>A1</option>
+                        <option>A2</option>
+                    </select>
+                    <p>10 orders · No time limit · Try again if you need to</p><button id="begin">Start working →</button>
+                </section>
+                <section id="game" class="hidden">
+                    <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="pill"
+                            id="progress"></span><span class="pill" id="score"></span></div>
+                    <div class="bar" role="progressbar" aria-label="Orders completed" aria-valuemin="0"
+                        aria-valuemax="10" aria-valuenow="0">
+                        <div id="bar"></div>
+                    </div>
+                    <div class="layout">
+                        <div class="panel">
+                            <div class="tag">NORTH POLE POST</div>
+                            <h2>New order</h2>
+                            <div id="order" class="order"></div>
+                            <p class="muted" style="margin-top:10px">Choose one toy and one wrapping colour.</p>
+                            <h2 style="margin-top:16px">Toy shelf</h2>
+                            <div id="toys" class="shelf"></div>
+                        </div>
+                        <div class="panel">
+                            <h2>Wrapping station</h2>
+                            <div id="wraps" class="wraps"></div>
+                            <div id="boxarea" class="boxarea"></div>
+                            <div class="toolbar"><button id="pack" disabled>Pack gift</button><button id="send"
+                                    disabled>Send gift →</button></div>
+                            <div id="feedback" class="feedback" aria-live="polite"></div>
+                            <div class="tag">DELIVERY CONVEYOR</div>
+                            <div id="belt" class="belt"></div>
+                        </div>
+                    </div>
+                </section>
+                <section id="finish" class="finish hidden">
+                    <div class="big">⭐🎄⭐</div>
+                    <h2>Christmas is saved!</h2>
+                    <p id="result"></p>
+                    <p>Speaking challenge: Which toy would you like for Christmas? What colour wrapping would you
+                        choose? Why?</p>
+                    <div class="toolbar" style="justify-content:center"><button id="again">Play again</button><button
+                            id="menu" class="secondary">Choose level</button></div>
+                </section>
+            </div>
+            <div class="roof"></div>
+        </section>
+        <footer>🌸</footer>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
